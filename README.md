@@ -34,6 +34,10 @@ Download `betterToc.qmd` from the [latest release](https://github.com/rmitchells
 
 Copy to `/home/root/xovi/exthome/qt-resource-rebuilder/` and restart xovi.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/bettertoc](https://support.scottlabs.io/p/bettertoc).
+
 ## Companion extensions
 
 - [betterTocCollapse](https://github.com/rmitchellscott/xovi-qmd-extensions) — adds chevrons to collapse/expand ToC entries based on indent
